@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Uniq Burger">
+  <defs>
+    <path id="arcTop" d="M26 100 A74 74 0 0 1 174 100" />
+    <path id="arcBottom" d="M34 100 A66 66 0 0 0 156 100" />
+  </defs>
+  <g class="lg-badge">
+    <circle cx="100" cy="100" r="96" fill="#cf3524" />
+    <circle cx="100" cy="100" r="88" fill="none" stroke="#ffe9c4" stroke-width="2.5" />
+    <circle cx="100" cy="100" r="80" fill="#b92a1b" />
+  </g>
+  <g class="lg-arc">
+    <text fill="#ffe9c4" font-family="Arial Black, Arial, sans-serif" font-size="15" font-weight="900" letter-spacing="2.2" text-anchor="middle">
+      <textPath href="#arcTop" startOffset="50%">UNIQ BURGER</textPath>
+    </text>
+    <text fill="#ffd23f" font-family="Arial, sans-serif" font-size="10" font-weight="800" letter-spacing="1.8" text-anchor="middle">
+      <textPath href="#arcBottom" startOffset="50%">MADE HEAVY · EATEN FAST</textPath>
+    </text>
+  </g>
+  <g class="lg-steam" fill="none" stroke="#ffe9c4" stroke-width="3.2" stroke-linecap="round">
+    <path d="M84 54 q-4 -5 0 -9" />
+    <path d="M100 50 q-4 -5 0 -9" />
+    <path d="M116 54 q-4 -5 0 -9" />
+  </g>
+  <g class="lg-bun-bottom">
+    <path d="M48 134 h104 v6 c0 10 -12 14 -52 14 s-52 -4 -52 -14 z" fill="#d68a45" />
+    <path d="M52 142 h96" stroke="#b9742f" stroke-width="2.5" stroke-linecap="round" opacity=".55" />
+  </g>
+  <g class="lg-patty">
+    <rect x="42" y="114" width="116" height="22" rx="11" fill="#5a3020" />
+    <rect x="52" y="119" width="30" height="5" rx="2.5" fill="#7a4a33" opacity=".7" />
+    <rect x="96" y="124" width="40" height="5" rx="2.5" fill="#7a4a33" opacity=".55" />
+  </g>
+  <g class="lg-cheese">
+    <path d="M44 106 l112 0 l-8 14 l-22 -8 l-26 11 l-26 -10 l-22 7 z" fill="#f8b326" />
+  </g>
+  <g class="lg-lettuce">
+    <path d="M40 100 q10 -9 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 v9 h-120 z" fill="#79c043" />
+    <path d="M44 104 q9 -6 18 0 t18 0 t18 0 t18 0 t18 0 t18 0" fill="none" stroke="#5ea232" stroke-width="2" opacity=".6" />
+  </g>
+  <g class="lg-bun-top">
+    <path d="M46 97 c0 -29 24 -43 54 -43 s54 14 54 43 z" fill="#e7a45c" />
+    <path d="M52 86 c8 -14 24 -22 48 -22" fill="none" stroke="#f6c689" stroke-width="4" stroke-linecap="round" opacity=".7" />
+    <g fill="#ffe9c4">
+      <ellipse cx="76" cy="76" rx="5" ry="2.6" transform="rotate(-24 76 76)" />
+      <ellipse cx="100" cy="66" rx="5" ry="2.6" transform="rotate(4 100 66)" />
+      <ellipse cx="124" cy="76" rx="5" ry="2.6" transform="rotate(24 124 76)" />
+      <ellipse cx="62" cy="90" rx="4.6" ry="2.4" transform="rotate(-40 62 90)" />
+      <ellipse cx="138" cy="90" rx="4.6" ry="2.4" transform="rotate(40 138 90)" />
+      <ellipse cx="88" cy="84" rx="4.6" ry="2.4" transform="rotate(-12 88 84)" />
+      <ellipse cx="112" cy="84" rx="4.6" ry="2.4" transform="rotate(12 112 84)" />
+    </g>
+  </g>
+</svg>

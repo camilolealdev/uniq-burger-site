@@ -1,0 +1,20 @@
+{
+  "name": "uniq-burger",
+  "version": "1.0.0",
+  "description": "Uniq Burger — a 3D burger restaurant site: combos, a burger you stack, a menu book, a kitchen scale, pizza, offers and packing.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.6"
+  }
+}

@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#cf3524" />
+    <title>Uniq Burger — Made heavy, eaten fast</title>
+    <meta name="description" content="Uniq Burger: combos, a burger you stack, a menu book, a kitchen scale, pizza and offers. You should be hungry before you read a word." />
+    <link rel="icon" type="image/svg+xml" href="/img/logo.svg" />
+    <link rel="preload" as="image" href="/img/eat-burger.jpg" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body class="is-loading">
+    <!-- Preloader -->
+    <div id="preloader" aria-hidden="true">
+      <div class="pre-logo" id="preLogo">
+        <div class="pre-mark">
+          <svg id="preMark" class="logo-svg logo-svg--big" viewBox="0 0 200 200" aria-hidden="true">
+            <defs>
+              <path id="preArcTop" d="M26 100 A74 74 0 0 1 174 100" />
+              <path id="preArcBottom" d="M34 100 A66 66 0 0 0 156 100" />
+            </defs>
+            <g class="lg-badge">
+              <circle cx="100" cy="100" r="96" fill="#cf3524" />
+              <circle cx="100" cy="100" r="88" fill="none" stroke="#ffe9c4" stroke-width="2.5" />
+              <circle cx="100" cy="100" r="80" fill="#b92a1b" />
+            </g>
+            <g class="lg-arc">
+              <text fill="#ffe9c4" font-family="Arial Black, Arial, sans-serif" font-size="15" font-weight="900" letter-spacing="2.2" text-anchor="middle">
+                <textPath href="#preArcTop" startOffset="50%">UNIQ BURGER</textPath>
+              </text>
+              <text fill="#ffd23f" font-family="Arial, sans-serif" font-size="10" font-weight="800" letter-spacing="1.8" text-anchor="middle">
+                <textPath href="#preArcBottom" startOffset="50%">MADE HEAVY · EATEN FAST</textPath>
+              </text>
+            </g>
+            <g class="lg-steam" fill="none" stroke="#ffe9c4" stroke-width="3.2" stroke-linecap="round">
+              <path d="M84 54 q-4 -5 0 -9" />
+              <path d="M100 50 q-4 -5 0 -9" />
+              <path d="M116 54 q-4 -5 0 -9" />
+            </g>
+            <g class="lg-bun-bottom">
+              <path d="M48 134 h104 v6 c0 10 -12 14 -52 14 s-52 -4 -52 -14 z" fill="#d68a45" />
+              <path d="M52 142 h96" stroke="#b9742f" stroke-width="2.5" stroke-linecap="round" opacity=".55" />
+            </g>
+            <g class="lg-patty">
+              <rect x="42" y="114" width="116" height="22" rx="11" fill="#5a3020" />
+              <rect x="52" y="119" width="30" height="5" rx="2.5" fill="#7a4a33" opacity=".7" />
+              <rect x="96" y="124" width="40" height="5" rx="2.5" fill="#7a4a33" opacity=".55" />
+            </g>
+            <g class="lg-cheese">
+              <path d="M44 106 l112 0 l-8 14 l-22 -8 l-26 11 l-26 -10 l-22 7 z" fill="#f8b326" />
+            </g>
+            <g class="lg-lettuce">
+              <path d="M40 100 q10 -9 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 v9 h-120 z" fill="#79c043" />
+              <path d="M44 104 q9 -6 18 0 t18 0 t18 0 t18 0 t18 0 t18 0" fill="none" stroke="#5ea232" stroke-width="2" opacity=".6" />
+            </g>
+            <g class="lg-bun-top">
+              <path d="M46 97 c0 -29 24 -43 54 -43 s54 14 54 43 z" fill="#e7a45c" />
+              <path d="M52 86 c8 -14 24 -22 48 -22" fill="none" stroke="#f6c689" stroke-width="4" stroke-linecap="round" opacity=".7" />
+              <g fill="#ffe9c4">
+                <ellipse cx="76" cy="76" rx="5" ry="2.6" transform="rotate(-24 76 76)" />
+                <ellipse cx="100" cy="66" rx="5" ry="2.6" transform="rotate(4 100 66)" />
+                <ellipse cx="124" cy="76" rx="5" ry="2.6" transform="rotate(24 124 76)" />
+                <ellipse cx="62" cy="90" rx="4.6" ry="2.4" transform="rotate(-40 62 90)" />
+                <ellipse cx="138" cy="90" rx="4.6" ry="2.4" transform="rotate(40 138 90)" />
+                <ellipse cx="88" cy="84" rx="4.6" ry="2.4" transform="rotate(-12 88 84)" />
+                <ellipse cx="112" cy="84" rx="4.6" ry="2.4" transform="rotate(12 112 84)" />
+              </g>
+            </g>
+          </svg>
+          <span class="bm-burst"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></span>
+        </div>
+        <div class="pre-word" aria-hidden="true">
+          <span>U</span><span>N</span><span>I</span><span>Q</span>
+        </div>
+        <div class="pre-sub"><span>B</span><span>U</span><span>R</span><span>G</span><span>E</span><span>R</span></div>
+      </div>
+    </div>
+
+    <!-- Nav bar -->
+    <header id="nav">
+      <a class="brand" href="#top" aria-label="Uniq Burger — back to top">
+        <img class="brand-logo" src="/img/logo.svg" alt="" width="46" height="46" draggable="false" />
+        <span class="brand-word">UNIQ<em>BURGER</em></span>
+      </a>
+
+      <nav class="tickets" aria-label="Sections">
+        <a href="#top" class="ticket" style="--tilt: -2.2deg; --hang: 6px; --d: 0">Combos</a>
+        <a href="#stack" class="ticket" style="--tilt: 1.6deg; --hang: 10px; --d: 1">Build</a>
+        <a href="#menu" class="ticket" style="--tilt: -1.2deg; --hang: 5px; --d: 2">Menu</a>
+        <a href="#range" class="ticket" style="--tilt: 2.2deg; --hang: 9px; --d: 3">Range</a>
+        <a href="#scale" class="ticket" style="--tilt: -1.8deg; --hang: 6px; --d: 4">Scale</a>
+        <a href="#pizza" class="ticket" style="--tilt: 1.4deg; --hang: 11px; --d: 5">Pizza</a>
+        <a href="#offers" class="ticket" style="--tilt: -2.4deg; --hang: 7px; --d: 6">Deals</a>
+        <a href="#wall" class="ticket" style="--tilt: 1.8deg; --hang: 6px; --d: 7">Wall</a>
+      </nav>
+
+      <a id="navOrder" class="order-pill" href="#order" aria-label="Go to your order">
+        <span class="op-label">Your order</span>
+        <b id="navTotal">$0.00</b>
+        <i id="navWeight">0 g</i>
+      </a>
+    </header>
+
+    <main id="main">
+      <!-- 1. HERO / COMBOS -->
+      <section id="top" class="hero snap" data-wall="#cf3524" data-ink="#ffe9c4" aria-label="Combos">
+        <div class="hero-wall"></div>
+        <div class="leaf-overlay" aria-hidden="true"></div>
+        <div class="hero-big" id="heroBig" aria-hidden="true">CLASSIC</div>
+        <div class="hero-stage" id="heroStage" hidden>
+          <div class="hero-photo-wrap"><img id="heroPhoto" class="hero-photo" alt="" draggable="false" /></div>
+        </div>
+        <canvas id="heroCanvas" class="hero-canvas"></canvas>
+
+        <div class="hero-info">
+          <p class="kicker"><span>Combo</span> <b id="heroIdx">01</b> / <span id="heroCount">04</span></p>
+          <h1 id="heroName">The Classic</h1>
+          <p class="hero-line" id="heroLine">Beef, cheddar, pickles. No notes.</p>
+          <div class="hero-meta">
+            <span class="hero-weight"><b id="heroWeight">420</b> g</span>
+            <span class="hero-price" id="heroPrice">$34.90</span>
+          </div>
+          <button id="heroAdd" class="btn btn--big" type="button">Add to order</button>
+        </div>
+
+        <div class="hero-controls">
+          <div class="hero-arrows">
+            <button id="heroPrev" class="arrow" type="button" aria-label="Previous combo">&#8592;</button>
+            <button id="heroNext" class="arrow" type="button" aria-label="Next combo">&#8594;</button>
+          </div>
+          <div class="hero-dots" id="heroDots" role="tablist" aria-label="Choose a combo"></div>
+          <p class="hero-swipe">Swipe the combo</p>
+        </div>
+      </section>
+
+      <!-- 2. BURGER LAYER BY LAYER -->
+      <section id="stack" class="stack" aria-label="Build the burger">
+        <div class="stack-sticky">
+          <div class="stack-wall"></div>
+          <div class="stack-big" aria-hidden="true"><span id="stackBig">0</span><i>g</i></div>
+
+          <div class="bstack" id="bstack" aria-hidden="true">
+            <div class="bstack-shadow"></div>
+            <div class="bstack-layers" id="bstackLayers"></div>
+          </div>
+
+          <div class="stack-head">
+            <p class="kicker">The house burger</p>
+            <h2>Built layer by layer.</h2>
+          </div>
+
+          <div class="stack-opts" id="stackOpts">
+            <div class="opts-head">
+              <p class="opts-title"><b>1</b> Start from the menu</p>
+              <button id="stackReset" class="opts-reset" type="button" disabled aria-label="Reset the burger to The Classic">&#8634; Reset</button>
+            </div>
+            <div class="opts-row" id="pattyOpts" role="radiogroup" aria-label="Pick a burger from the menu"></div>
+            <p class="opts-title"><b>2</b> Add from those burgers</p>
+            <div class="opts-row" id="extraOpts" role="group" aria-label="Add ingredients from the menu burgers"></div>
+          </div>
+
+          <ol class="stack-list" id="stackList" aria-label="Layers"></ol>
+
+          <div class="stack-foot">
+            <p class="stack-line" id="stackLine">Keep scrolling. The burger builds itself.</p>
+            <button id="stackAdd" class="btn" type="button" disabled>Add your burger</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. MENU BOOK -->
+      <section id="menu" class="menu" aria-label="The menu">
+        <div class="menu-sticky">
+          <div class="menu-wood" aria-hidden="true"></div>
+          <div class="menu-head">
+            <p class="kicker">The menu</p>
+            <h2 id="menuTitle">Open the book.</h2>
+          </div>
+
+          <div class="book" id="book" aria-live="polite">
+            <div class="book-cover" id="bookCover">
+              <span class="book-cover__kicker">Uniq Burger</span>
+              <strong>THE<br />MENU</strong>
+              <span class="book-cover__foot">Five chapters · Made fresh</span>
+            </div>
+            <div class="book-pages" id="bookPages"></div>
+          </div>
+
+          <div class="book-mobile" id="bookMobile" hidden>
+            <div class="bm-page" id="bmPage"></div>
+            <div class="bm-nav">
+              <button id="bmPrev" class="arrow" type="button" aria-label="Previous page">&#8592;</button>
+              <span id="bmCount">1 / 10</span>
+              <button id="bmNext" class="arrow" type="button" aria-label="Next page">&#8594;</button>
+            </div>
+          </div>
+
+          <p class="menu-hint" id="menuHint">Keep scrolling to turn the page. Tap a dish to add it.</p>
+        </div>
+      </section>
+
+      <!-- 4. THE RANGE -->
+      <section id="range" class="range snap" aria-label="The range">
+        <div class="range-head">
+          <p class="kicker">The range</p>
+          <h2>Pick a kind.</h2>
+        </div>
+        <div class="tabs" id="rangeTabs" role="tablist" aria-label="Kinds of food"></div>
+        <div class="cards" id="rangeCards"></div>
+      </section>
+
+      <!-- 5. THE WEIGHING SCALE -->
+      <section id="scale" class="scale snap" aria-label="Weigh your combo">
+        <div class="scale-stage">
+          <canvas id="scaleCanvas" class="scale-canvas"></canvas>
+          <div class="scale-float" aria-hidden="true">WEIGH<br />YOUR<br />COMBO</div>
+        </div>
+        <aside class="scale-side">
+          <p class="kicker">The kitchen scale</p>
+          <h2>Drop it on the pan.</h2>
+          <p class="scale-sub">Tap a food. Watch the needle and the price.</p>
+          <div class="scale-foods" id="scaleFoods"></div>
+
+          <div class="scale-sum">
+            <div><span>Weight</span><b id="scaleWeight">0 g</b></div>
+            <div><span>Price</span><b id="scalePrice">$0.00</b></div>
+          </div>
+          <p class="scale-match" id="scaleMatch" aria-live="polite"></p>
+          <div class="scale-actions">
+            <button id="scaleAdd" class="btn" type="button" disabled>Add all to order</button>
+            <button id="scaleClear" class="btn btn--ghost" type="button">Clear pan</button>
+          </div>
+        </aside>
+      </section>
+
+      <!-- 6. THE PIZZA -->
+      <section id="pizza" class="pizza-sec" aria-label="The pizza">
+        <div class="pizza-sticky">
+          <div class="pizza-tiles" aria-hidden="true"></div>
+          <canvas id="pizzaCanvas" class="pizza-canvas"></canvas>
+          <div class="pizza-photo" id="pizzaPhoto" hidden>
+            <div class="pizza-plate" id="pizzaPlate">
+              <img id="pizzaRest" class="pizza-art" alt="Pizza seen from above" draggable="false" />
+              <svg class="pizza-cheese" id="pizzaCheese" viewBox="0 0 100 100" aria-hidden="true">
+                <polygon id="chFaceA" points="" />
+                <polygon id="chFaceB" points="" />
+              </svg>
+              <img id="pizzaSlice" class="pizza-art" alt="" draggable="false" />
+            </div>
+          </div>
+          <div class="pizza-hud">
+            <p class="kicker">The pizza</p>
+            <h2>Spin it. Change it. Pull it.</h2>
+            <div class="pizza-toppings" id="pizzaToppings" role="group" aria-label="Pizza topping"></div>
+            <p class="pizza-drag" id="pizzaDrag">Drag the pizza to spin it.</p>
+          </div>
+          <div class="pizza-meter">
+            <span>Cheese stretch</span>
+            <b><span id="cheeseCm">0</span> cm</b>
+            <i><em id="cheeseBar"></em></i>
+          </div>
+          <button id="pizzaAdd" class="btn" type="button">Add this pizza to your order</button>
+        </div>
+      </section>
+
+      <!-- 7. THE OFFERS -->
+      <section id="offers" class="offers snap" aria-label="Offers">
+        <div class="offers-stage" id="offersStage"></div>
+        <div class="offers-ui">
+          <div class="offer-nums" id="offerNums" role="tablist" aria-label="Choose an offer"></div>
+          <p class="offer-hint" id="offerHint">Swipe the poster, or pick a number.</p>
+        </div>
+      </section>
+
+      <!-- 8. THE PHOTO BLOCKS -->
+      <section id="wall" class="wall snap" aria-label="Hungry people">
+        <div class="wall-grid-wrap">
+          <div class="wall-grid" id="wallGrid" aria-hidden="true"></div>
+          <p class="wall-tap">Tap a block</p>
+        </div>
+        <div class="wall-info">
+          <p class="kicker">Hungry people</p>
+          <h2 id="wallHeadline">Bite first. Talk later.</h2>
+          <p class="wall-dish" id="wallDish">The Classic</p>
+          <button id="wallAdd" class="btn" type="button">Add to order</button>
+          <div class="wall-previews" id="wallPreviews" role="tablist" aria-label="Pictures"></div>
+        </div>
+      </section>
+
+      <!-- 9. ORDER AND PACKING -->
+      <section id="order" class="order" aria-label="Your order">
+        <div class="order-slip-wrap">
+          <div class="slip">
+            <div class="slip-top">
+              <span>UNIQ BURGER</span>
+              <span id="slipNo">#UB-0000</span>
+            </div>
+            <p class="slip-meta" id="slipMeta">Order slip · counter 2</p>
+            <ul class="slip-lines" id="slipLines"></ul>
+            <div class="slip-totals">
+              <div><span>Weight</span><b id="slipWeight">0 g</b></div>
+              <div class="slip-total"><span>Total</span><b id="slipTotal">$0.00</b></div>
+            </div>
+            <p class="slip-foot">Prices include tax. This is a demo kitchen.</p>
+          </div>
+        </div>
+
+        <div class="order-side">
+          <div class="order-form" id="orderForm">
+            <p class="kicker">Almost eating</p>
+            <h2>Send the order.</h2>
+            <form id="checkoutForm" novalidate>
+              <label>
+                <span>Your name</span>
+                <input id="fName" name="name" type="text" autocomplete="name" placeholder="Who is eating?" required />
+              </label>
+              <label>
+                <span>Phone</span>
+                <input id="fPhone" name="phone" type="tel" autocomplete="tel" placeholder="So we can call you" />
+              </label>
+              <label>
+                <span>Where to</span>
+                <input id="fAddr" name="address" type="text" autocomplete="street-address" placeholder="Street, number, apartment" />
+              </label>
+              <p class="form-err" id="formErr" role="alert"></p>
+              <button id="placeOrder" class="btn btn--big" type="submit">Place the order</button>
+            </form>
+          </div>
+
+          <div class="pack" id="pack" hidden aria-live="polite">
+            <div class="pack-steps" id="packSteps">
+              <span data-step="box">Box the pizza</span>
+              <span data-step="bag">Fill the bag</span>
+              <span data-step="seal">Seal it</span>
+            </div>
+            <div class="pack-scene" id="packScene">
+              <div class="pk-box" id="pkBox">
+                <div class="pk-box-base"></div>
+                <div class="pk-box-flap pf-top"></div>
+                <div class="pk-box-flap pf-bottom"></div>
+                <div class="pk-box-flap pf-left"></div>
+                <div class="pk-box-flap pf-right"></div>
+                <div class="pk-box-items" id="pkBoxItems"></div>
+              </div>
+              <div class="pk-bag" id="pkBag">
+                <div class="pk-bag-body"></div>
+                <div class="pk-bag-items" id="pkBagItems"></div>
+                <div class="pk-bag-top" id="pkBagTop"><i></i><i></i></div>
+                <div class="pk-sticker" id="pkSticker"><span>UNIQ</span><b id="pkNo">#UB-0000</b></div>
+              </div>
+            </div>
+            <p class="pack-msg" id="packMsg">Packing…</p>
+            <button id="packAgain" class="btn btn--ghost" type="button" hidden>Start a new order</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. FOOTER -->
+      <footer id="footer" class="footer" aria-label="Footer">
+        <div class="footer-sand" aria-hidden="true"></div>
+        <div class="footer-word" id="footerWord" aria-hidden="true">
+          <span>U</span><span>N</span><span>I</span><span>Q</span>
+        </div>
+        <canvas id="footerCanvas" class="footer-canvas"></canvas>
+        <p class="footer-hint" aria-hidden="true">Knock the food about</p>
+        <div class="footer-bottom">
+          <nav class="footer-links" aria-label="Footer links">
+            <a href="#top">Combos</a>
+            <a href="#menu">Menu</a>
+            <a href="#offers">Deals</a>
+            <a href="#order">Order</a>
+          </nav>
+          <p class="footer-hours"><b>Open daily</b> 11:00 – 23:00 · 12 Market Lane</p>
+          <a href="#top" class="btn btn--sand">Order something</a>
+        </div>
+      </footer>
+    </main>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="flyLayer" aria-hidden="true"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
